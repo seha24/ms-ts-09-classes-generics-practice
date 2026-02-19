@@ -1,1 +1,1 @@
-{"version":3,"file":"linked-list.js","sourceRoot":"","sources":["linked-list.ts"],"names":[],"mappings":";;AAAA,MAAM,QAAQ;CAAG;AAEjB,MAAM,UAAU;IACN,IAAI,CAAY;IAChB,MAAM,GAAG,CAAC,CAAC;CACpB"}
+{"version":3,"file":"linked-list.js","sourceRoot":"","sources":["linked-list.ts"],"names":[],"mappings":";;AAAA,MAAM,QAAQ;CAAG;AAEjB,MAAM,UAAU;IACN,IAAI,CAAY;IAChB,MAAM,GAAG,CAAC,CAAC;IAEnB,GAAG,CAAI,KAAQ,IAAG,CAAC;CACpB;AAED,MAAM,UAAU,GAAG,IAAI,UAAU,EAAU,CAAC;AAC5C,MAAM,QAAQ,GAAG,IAAI,UAAU,EAAU,CAAC"}
